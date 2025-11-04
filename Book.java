@@ -14,4 +14,6 @@ public class Book {
     public String getBookInfo() {
         return this.title + " - " + this.price;
     }
+
+    // this is a comment
 }
