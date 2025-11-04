@@ -6,4 +6,12 @@ public class Book {
         this.title = t;
         this.price = p;
     }
+
+    public String getTitle() {
+        return this.title;
+    }
+
+    public String getBookInfo() {
+        return this.title + " - " + this.price;
+    }
 }
